@@ -18,5 +18,5 @@ IPSec News
 * [Data Breaches](https://www.databreaches.net/)
 
 Podcasts/Videos
-[James Lyne](https://duckduckgo.com/?q=james+lyne+youtube&t=ffab&atb=v146-2__&ia=videos&iax=videos)
-[Kevin Mitnick](https://duckduckgo.com/?q=kevin+mitnick+youtube&t=ffab&atb=v146-2__&iar=videos&iax=videos&ia=videos)
+* [James Lyne](https://duckduckgo.com/?q=james+lyne+youtube&t=ffab&atb=v146-2__&ia=videos&iax=videos)
+* [Kevin Mitnick](https://duckduckgo.com/?q=kevin+mitnick+youtube&t=ffab&atb=v146-2__&iar=videos&iax=videos&ia=videos)
