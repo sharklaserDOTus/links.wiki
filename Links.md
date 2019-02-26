@@ -1,4 +1,5 @@
-[AbuseIPDB](https://www.abuseipdb.com/)
+IP Lookups
+* [AbuseIPDB](https://www.abuseipdb.com/)
 * [WHOIS by IP or domain](https://www.ultratools.com/tools/ipWhoisLookupResult)
 
 ***
